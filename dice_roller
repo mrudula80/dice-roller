@@ -1,0 +1,20 @@
+import random
+
+def roll_dice():
+    return random.randint(1, 6)
+
+print("🎲 Welcome to the Dice Roller Simulator!")
+
+while True:
+    choice = input("\nRoll the dice? (yes/no): ").lower()
+
+    if choice == "yes":
+        dice = roll_dice()
+        print(f"You rolled: {dice}")
+
+    elif choice == "no":
+        print("Thanks for playing! 👋")
+        break
+
+    else:
+        print("Please enter 'yes' or 'no'.")
